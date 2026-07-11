@@ -19,10 +19,12 @@ Aplikasi cuaca mobile sederhana yang mengambil data dari Open-Meteo secara grati
 - Riwayat pencarian
 
 ## Screenshot (uji di Expo Go)
-1. Kosong: layar awal dengan petunjuk mengetik kota
-2. Loading: spinner saat request sedang diproses
-3. Sukses: kartu cuaca lengkap dengan data kota dan cuaca
-4. Error: pesan error saat kota tidak ditemukan
+Berikut adalah dua screenshot tampilan aplikasi:
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/473e3bc8-bd14-4979-b970-1c96bbdeaa2f" width="300" alt="WeatherFinder Tampilan Kosong" />
+  <img src="https://github.com/user-attachments/assets/3d05235b-2038-446b-aaaf-24abc049849e" width="300" alt="WeatherFinder Hasil Cari Medan" />
+</div>
 
 ## Cara menjalankan
 1. Masuk ke folder proyek
@@ -39,30 +41,22 @@ Aplikasi cuaca mobile sederhana yang mengambil data dari Open-Meteo secara grati
 Link Expo Snack dapat ditambahkan setelah proyek di-publish ke Expo Snack.
 
 ## Contoh kode memasukkan gambar
-Berikut contoh cara menampilkan gambar di React Native Expo.
+Berikut contoh cara menampilkan gambar di React Native Expo. Kesalahan pada kode sebelumnya adalah memasukkan tag HTML `<img ...>` ke dalam fungsi `require()`.
 
 ### 1. Gambar lokal dari folder assets
+Gunakan `require()` untuk path lokal.
+
 ```javascript
 import { Image, View, StyleSheet } from 'react-native';
 
 export default function Example() {
   return (
-    <View style={styles.container}>
-      <Image
-        source={require('<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 17 46 12" src="https://github.com/user-attachments/assets/473e3bc8-bd14-4979-b970-1c96bbdeaa2f" />
-'/>
-')}
-        style={styles.image}
-      />
+    <View style="{styles.container}">
+      {/* Gambar 1 (Kosong) */}
+      <Image source="{require('./assets/yunku.png')}" style="{styles.image}"/>
+      {/* Gambar 2 (Hasil) */}
+      <Image source="{require('./assets/terrjes.png')}" style="{styles.image}"/>
     </View>
-    <View style={styles.container}>
-      <Image
-        source={require('<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 17 46 12 (1)" src="https://github.com/user-attachments/assets/3d05235b-2038-446b-aaaf-24abc049849e" />
-')}
-        style={styles.image}
-      />
-    </View>
-
   );
 }
 
@@ -71,6 +65,8 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
+    gap: 20, // Tambahkan jarak
+    padding: 20,
   },
   image: {
     width: 150,
@@ -78,7 +74,3 @@ const styles = StyleSheet.create({
     borderRadius: 12,
   },
 });
-```
-
-
-"# pemmobile-p10" 
