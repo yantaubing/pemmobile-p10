@@ -49,14 +49,15 @@ export default function Example() {
   return (
     <View style={styles.container}>
       <Image
-        source={require('<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 17 46 12" src="https://github.com/user-attachments/assets/aa6207bc-c297-416b-844b-e38951a265a1" />
+        source={require('<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 17 46 12" src="https://github.com/user-attachments/assets/473e3bc8-bd14-4979-b970-1c96bbdeaa2f" />
+'/>
 ')}
         style={styles.image}
       />
     </View>
     <View style={styles.container}>
       <Image
-        source={require('![Uploading WhatsApp Image 2026-07-11 at 17.46.12 (1).png…]()
+        source={require('<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 17 46 12 (1)" src="https://github.com/user-attachments/assets/3d05235b-2038-446b-aaaf-24abc049849e" />
 ')}
         style={styles.image}
       />
