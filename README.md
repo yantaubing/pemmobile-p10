@@ -49,13 +49,15 @@ export default function Example() {
   return (
     <View style={styles.container}>
       <Image
-        source={require('./assets/yunku.png')}
+        source={require('<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 17 46 12" src="https://github.com/user-attachments/assets/aa6207bc-c297-416b-844b-e38951a265a1" />
+')}
         style={styles.image}
       />
     </View>
     <View style={styles.container}>
       <Image
-        source={require('./assets/terrjes.png')}
+        source={require('![Uploading WhatsApp Image 2026-07-11 at 17.46.12 (1).png…]()
+')}
         style={styles.image}
       />
     </View>
